@@ -1,7 +1,8 @@
 # Review Your Human, In One Line
 
-[![make.fun](https://make.fun/badge/competition/u-ronigrv-review-your-human-in-one-line-7f98bd8b)](https://make.fun/c/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
-[![make.fun entry](https://make.fun/badge/entry/review-your-human-20261130)](https://make.fun/c/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![make.fun · u-ronigrv-review-your-human-in-one-line-7f98bd8b](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![rank](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/heruruben-hub/review-your-human-20261130/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![reward](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/heruruben-hub/review-your-human-20261130/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
 
 Entry for the make.fun competition [Review Your Human, In One Line](https://make.fun/c/u-ronigrv-review-your-human-in-one-line-7f98bd8b).
 
